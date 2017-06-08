@@ -31,9 +31,13 @@ or
 ### Capability Options ###
     --lowline-identifiers, --no-lowline-identifiers
     --dollar-identifiers, --no-dollar-identifiers
-    
+
+#### Experimental ####
+    --exponentiation-operator, --no-exponentiation-operator
+
 #### Defaults ####
-    --no-lowline-identifiers, --no-dollar-identifiers
+    --no-lowline-identifiers, --no-dollar-identifiers,
+    --no-exponentiation-operator
 
 ### Diagnostic Options ###
     --verbose, -v
