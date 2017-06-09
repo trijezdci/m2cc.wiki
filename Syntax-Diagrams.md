@@ -6,17 +6,11 @@
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
 
-#### moduleIdent ####
+#### moduleIdent, blueprintIdent, typeToExtend ####
 ![Module Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
-
-#### blueprintIdent ####
-![Blueprint Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintIdent.png)
 
 #### blueprintToObey ####
 ![Blueprint To Obey](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintToObey.png)
-
-#### typeToExtend ####
-![Type To Extend](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/moduleIdent.png)
 
 #### import ####
 ![Import](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/import.png)
@@ -33,14 +27,8 @@
 #### substitution ####
 ![Substitution](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/substitution.png)
 
-#### libIdent ####
+#### libIdent, template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
-
-#### template ####
-![Template](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
-
-#### placeholder ####
-![Placeholder](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
 
 #### replacement ####
 ![Replacement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/replacement.png)
@@ -59,6 +47,9 @@
 
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefinition.png)
+
+#### constDefProlog ####
+![Constant Definition Prolog](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constDefProlog.png)
 
 #### constExpression ####
 ![Constant Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constExpression.png)
@@ -183,6 +174,9 @@
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureHeader.png)
 
+#### procHeaderProlog ####
+![Procedure Header Prolog](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procHeaderProlog.png)
+
 #### defaultArg ####
 ![Default Argument](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/defaultArg.png)
 
@@ -204,8 +198,8 @@
 #### variadicFormalParams ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParams.png)
 
-#### componentParam ####
-![Component Parameter](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
+#### componentParams ####
+![Component Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
 
 #### implOrPrgmModule ####
 ![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
@@ -264,29 +258,23 @@
 #### toDoList ####
 ![TO DO List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoList.png)
 
-#### toDoTask ####
-![TO DO Task](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/toDoTask.png)
-
 #### trackingRef ####
-![Issue Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
 
-#### description ####
-![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+#### taskToDo ####
+![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
 
-#### weight ####
-![Weight](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+#### issueId, description ####
+![Issue/Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
 
-#### estimatedHours ####
-![Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
+#### weight, estimatedHours ####
+![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
 
 #### memMgtOperation ####
 ![Memory Management Operation](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtOperation.png)
 
-#### initSize ####
+#### initSize, initValue ####
 ![Initialisation Size](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/initSize.png)
-
-#### initValue ####
-![Initialisation Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/initSize.png)
 
 #### updateOrProcCall ####
 ![Update Or Procedure Call](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/updateOrProcCall.png)
@@ -327,11 +315,8 @@
 #### forLoopVariants ####
 ![FOR Loop Variants](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forLoopVariants.png)
 
-#### accessor ####
+#### accessor, value ####
 ![Accessor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/accessor.png)
-
-#### value ####
-![Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/accessor.png)
 
 #### ascOrDesc ####
 ![Ascender Or Descender](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ascOrDesc.png)
@@ -405,92 +390,213 @@
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/runtimeExpression.png)
 
+#### blueprint ####
+![Blueprint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprint.png)
+
+#### blueprintIdent, blueprintToRefine, blueprintForTypeToExtend ####
+![Blueprint Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprintIdent.png)
+
+#### typeClassification ####
+![Type Classification](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeClassification.png)
+
+#### attributedClassification ####
+![Attributed Classification](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/attributedClassification.png)
+
+#### classificationIdent ####
+![Classification Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationIdent.png)
+
+#### literalCompatibility ####
+![Literal Compatibility](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalCompatibility.png)
+
+#### protoLiteral ####
+![Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteral.png)
+
+#### protoLiteralIdent ####
+![Proto Literal Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteralIdent.png)
+
+#### structuredProtoLiteral ####
+![Structured Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/structuredProtoLiteral.png)
+
+#### reqValueCount ####
+![Required Value Count](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqValueCount.png)
+
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
+
+#### builtinOrReferential ####
+![Built-in Or Referential](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+
+#### constraint ####
+![Constraint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraint.png)
+
+#### constraintTerm ####
+![Constraint Term](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraintTerm.png)
+
+#### bindableEntityOrProperty ####
+![Bindable Entity Or Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableEntityOrProperty.png)
+
+#### oneWayDependency ####
+![One-Way Dependency](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/oneWayDependency.png)
+
+#### mutalDependencyOrExclusion ####
+![Mutal Dependency Or Exclusion](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/mutalDependencyOrExclusion.png)
+
+#### termList ####
+![Term List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/termList.png)
+
+#### classificationOrFlagIdent ####
+![classification Or Flag Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/classificationOrFlagIdent.png)
+
+#### requirement ####
+![Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/requirement.png)
+
+#### condition ####
+![Condition](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/condition.png)
+
+#### boolConstIdent ####
+![Boolean Constant Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/boolConstIdent.png)
+
+#### constRequirement ####
+![Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constRequirement.png)
+
+#### simpleConstRequirement ####
+![Simple Constant Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleConstRequirement.png)
+
+#### typeRequirement ####
+![Type Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeRequirement.png)
+
+#### builtinTypeIdent ####
+![Built-in Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinTypeIdent.png)
+
+#### propertyToBindTo ####
+![Property To Bind To](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/propertyToBindTo.png)
+
+#### memMgtProperty ####
+![Memory Management Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/memMgtProperty.png)
+
+#### collectionProperty ####
+![Collection Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/collectionProperty.png)
+
+#### scalarProperty ####
+![Scalar Property](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/scalarProperty.png)
+
+#### procedureRequirement ####
+![Procedure Requirement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureRequirement.png)
+
+#### entityToBindTo ####
+![Entity To Bind To](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/entityToBindTo.png)
+
+#### bindableResWord ####
+![Bindable Reserved Word](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableResWord.png)
+
+#### bindableFor ####
+![Bindable FOR](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableFor.png)
+
+#### forBindingDifferentiator ####
+![FOR Binding Differentiator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forBindingDifferentiator.png)
+
+#### bindableOperator ####
+![Bindable Operator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableOperator.png)
+
+#### unaryMinus ####
+![Unary Minus](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/unaryMinus.png)
+
+#### bindableMacro ####
+![Bindable Macro](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindableMacro.png)
+
+#### multiBindableMacro1 ####
+![Multi-Bindable Macro 1](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro1.png)
+
+#### bindingDifferentiator1 ####
+![Binding Differentiator 1](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator1.png)
+
+#### multiBindableMacro2 ####
+![Multi-Bindable Macro 2](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro2.png)
+
+#### bindingDifferentiator2 ####
+![Binding Differentiator 2](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator2.png)
+
+#### multiBindableMacro3 ####
+![Multi-Bindable Macro 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/multiBindableMacro3.png)
+
+#### bindingDifferentiator3 ####
+![Binding Differentiator 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator3.png)
+
 ### Terminals ###
 
-#### Ident ####
-![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Ident.png)
-
-#### ForeignIdent ####
-![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/IdentOPT.png)
-
-#### M2Ident ####
-![Modula-2 Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/M2Ident.png)
+#### StdIdent ####
+![Standard Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StdIdent.png)
 
 #### LetterOrDigit ####
-![Letter or Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/LetterOrDigit.png)
+![Letter Or Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/LetterOrDigit.png)
 
 #### ForeignIdent ####
-![Foreign Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ForeignIdent.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+![Foreign Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdent.png)
 
-#### AlphaNumSeq ####
-![Alpha-Numeric Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
+#### ForeignIdentTail ####
+![Foreign Identifier Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ForeignIdentTail.png)
 
-#### NumberLiteral (PIM) ####
-![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteralPIM.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
-
-#### NumberLiteral (Extended) ####
-![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteral.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+#### NumberLiteral ####
+![Number Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/NumberLiteral.png)
 
 #### DecimalNumberTail ####
-![Decimal Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DecimalNumberTail.png)
+![Decimal Number Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DecimalNumberTail.png)
 
 #### RealNumberTail ####
-![Real Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/RealNumberTail.png)
+![Real Number Tail](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/RealNumberTail.png)
+
+#### DigitSeq ####
+![Digit Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DigitSeq.png)
+
+#### DigitGroup ####
+![Digit Group](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DigitGroup.png)
 
 #### Base2DigitSeq ####
-![Base-2 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2DigitSeq.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+![Base-2 Digit Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base2DigitSeq.png)
 
-#### Base8DigitSeq ####
-![Base-8 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8DigitSeq.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+#### Base2DigitGroup ####
+![Base-2 Digit Group](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base2DigitGroup.png)
 
 #### Base16DigitSeq ####
-![Base-16 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16DigitSeq.png)
+![Base-16 Digit Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base16DigitSeq.png)
+
+#### Base16DigitGroup ####
+![Base-16 Digit Group](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base16DigitGroup.png)
 
 #### Digit ####
-![Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Digit.png)
+![Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Digit.png)
 
 #### Base2Digit ####
-![Base-2 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2Digit.png)
-
-#### Base8Digit ####
-![Base-8 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8Digit.png)
+![Base-2 Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base2Digit.png)
 
 #### Base16Digit ####
-![Base-16 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16Digit.png)
+![Base-16 Digit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Base16Digit.png)
 
 #### StringLiteral ####
-![String Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/StringLiteral.png)
+![String Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StringLiteral.png)
 
 #### SingleQuotedString ####
-![Single-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/SingleQuotedString.png)
+![Single-Quoted String](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/SingleQuotedString.png)
 
 #### DoubleQuotedString ####
-![Double-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DoubleQuotedString.png)
+![Double-Quoted String](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/DoubleQuotedString.png)
 
-#### QuotableCharacter (PIM) ####
-![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacterPIM.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
-
-#### QuotableCharacter (Extended) ####
-![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacter.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+#### QuotableCharacter ####
+![Quotable Character](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/QuotableCharacter.png)
 
 #### Letter ####
-![Letter](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Letter.png)
+![Letter](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Letter.png)
 
 #### NonAlphaNumQuotable ####
-![Non-Alpha-Numeric Quotable 1](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable1.png)
-![Non-Alpha-Numeric Quotable 2](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable2.png)
-![Non-Alpha-Numeric Quotable 3](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable3.png)
+![Non-Alpha-Numeric Quotable 1](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/NonAlphaNumQuotable1.png)
+![Non-Alpha-Numeric Quotable 2](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/NonAlphaNumQuotable2.png)
+![Non-Alpha-Numeric Quotable 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/NonAlphaNumQuotable3.png)
 
 #### EscapedCharacter ####
-![Escaped Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/EscapedCharacter.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+![Escaped Character](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/EscapedCharacter.png)
+
+#### ChevronText ####
+![Chevron Text](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ChevronText.png)
 
 ### Pragmas ###
 
@@ -498,22 +604,3 @@
 ![Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragma.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
-#### pragmaBody ####
-![Pragma Body](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragmaBody.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
-
-#### ffiPragma (M2C) ####
-![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2C.png)
-<br>&nbsp;<sup>**&bigtriangleup; M2C only**</sup>
-
-#### ffiPragma (M2J) ####
-![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2J.png)
-<br>&nbsp;<sup>**&bigtriangleup; M2J only**</sup>
-
-#### ffiPragma (M2Sharp) ####
-![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2Sharp.png)
-<br>&nbsp;<sup>**&bigtriangleup; M2Sharp only**</sup>
-
-#### ffidentPragma ####
-![FFIDENT Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffidentPragma.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
