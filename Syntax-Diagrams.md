@@ -1,7 +1,11 @@
-### Non-Terminals ###
+## Non-Terminals ##
+
+### Start Symbol ###
 
 #### compilationUnit ####
 ![Compilation Unit](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/compilationUnit.png)
+
+### Definition Module Syntax ###
 
 #### definitionModule ####
 ![Definition Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/definitionModule.png)
@@ -22,10 +26,7 @@
 ![Re-Export Tag](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reExport.png)
 
 #### libGenDirective ####
-![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective.png)
-
-#### substitution ####
-![Substitution](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/substitution.png)
+![Library Generation Directive](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libGenDirective2.png)
 
 #### libIdent, template, placeholder ####
 ![Library Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/libIdent.png)
@@ -66,6 +67,9 @@
 #### aliasType ####
 ![Alias Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/aliasType.png)
 
+#### typeIdent ####
+![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
+
 #### derivedType ####
 ![Derived Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/derivedType.png)
 
@@ -78,20 +82,20 @@
 #### range ####
 ![Range](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/range.png)
 
+#### lowerBound ####
+![Lower Bound](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/lowerBound.png)
+
 #### greaterThan ####
 ![Greater Than](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/greaterThan.png)
+
+#### upperBound ####
+![Upper Bound](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/upperBound.png)
 
 #### lessThan ####
 ![Less Than](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/lessThan.png)
 
 #### ordinalOrScalarType ####
 ![Ordinal Or Scalar Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalOrScalarType.png)
-
-#### typeIdent ####
-![Type Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/typeIdent.png)
-
-#### qualident ####
-![Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/qualident.png)
 
 #### enumType ####
 ![Enumeration Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/enumType.png)
@@ -159,17 +163,14 @@
 #### reqNumOfArgs ####
 ![Required Number of Arguments](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqNumOfArgs.png)
 
-#### terminator ####
-![List Terminator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/terminator.png)
-
-#### constQualident ####
-![Constant Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constQualident.png)
-
 #### variadicFormalType ####
 ![Variadic Formal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalType.png)
 
-#### componentType ####
-![Component Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentType.png)
+#### variadicTypeDescriptor ####
+![Variadic Type Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicTypeDescriptor.png)
+
+#### variadicTypeComponent ####
+![Variadic Type Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicTypeComponent.png)
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/procedureHeader.png)
@@ -197,9 +198,29 @@
 
 #### variadicFormalParams ####
 ![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParams.png)
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for Modula-2 calling convention, default**</sup>
 
-#### componentParams ####
-![Component Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/componentParam.png)
+#### varArgDescriptor ####
+![Variadic Argument Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varArgDescriptor.png)
+
+#### varArgComponent ####
+![Variadic Argument Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varArgComponent.png)
+
+#### variadicFormalParams (C-FFI) ####
+![Variadic Formal Parameters](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicFormalParamsCFFI.png)
+<br>&nbsp;<sup>**&bigtriangleup; Syntax for C calling convention,
+enabled by pragma &lt;&#42;FFI="C"&#42;&gt;**</sup>
+
+#### terminator ####
+![List Terminator](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/terminator.png)
+
+#### constQualident ####
+![Constant Qualified Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constQualident.png)
+
+#### argcRef, fmtStrRef ####
+![Argument Counter Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/argcRef.png)
+
+### Implementation and Program Module Syntax ###
 
 #### implOrPrgmModule ####
 ![Implementation Module](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/implOrPrgmModule.png)
@@ -246,6 +267,9 @@
 #### varOrFieldDeclaration ####
 ![Variable Or Field Declaration](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/varOrFieldDeclaration.png)
 
+#### anonType ####
+![Anononymous Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/anonType.png)
+
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/statementSequence.png)
 
@@ -261,11 +285,17 @@
 #### trackingRef ####
 ![Tracking Reference](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/trackingRef.png)
 
+#### issueId ####
+![Issue ID](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/issueId.png)
+
+#### wholeNumber ####
+![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
+
 #### taskToDo ####
 ![Task To Do](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/taskToDo.png)
 
-#### issueId, description ####
-![Issue/Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
+#### description ####
+![Description](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/description.png)
 
 #### weight, estimatedHours ####
 ![Weight/Estimated Hours](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/estimatedHours.png)
@@ -292,7 +322,7 @@
 ![Boolean Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/boolExpression.png)
 
 #### caseStatement ####
-![CASE Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/caseStatement.png)
+![CASE Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/caseStatement2.png)
 
 #### case ####
 ![Case](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/case.png)
@@ -310,7 +340,7 @@
 ![REPEAT Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/repeatStatement.png)
 
 #### forStatement ####
-![FOR Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forStatement.png)
+![FOR Statement](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forStatement2.png)
 
 #### forLoopVariants ####
 ![FOR Loop Variants](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/forLoopVariants.png)
@@ -323,6 +353,12 @@
 
 #### iterableExpr ####
 ![Iterable Expr](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/iterableExpr.png)
+
+#### ordinalRange ####
+![Ordinal Range](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalRange.png)
+
+#### firstValue, lastValue ####
+![First Value/Last Value](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/firstValue.png)
 
 #### ordinalType ####
 ![Ordinal Type](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ordinalType.png)
@@ -390,6 +426,8 @@
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/runtimeExpression.png)
 
+### Blueprint Syntax ###
+
 #### blueprint ####
 ![Blueprint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/blueprint.png)
 
@@ -411,20 +449,29 @@
 #### protoLiteral ####
 ![Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteral.png)
 
-#### protoLiteralIdent ####
-![Proto Literal Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/protoLiteralIdent.png)
+#### simpleProtoLiteral ####
+![Simple Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/simpleProtoLiteral.png)
 
-#### structuredProtoLiteral ####
-![Structured Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/structuredProtoLiteral.png)
+#### compoundProtoLiteral ####
+![Compound Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/compoundProtoLiteral.png)
+
+#### literalComponentList ####
+![Literal Component List](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalComponentList.png)
+
+#### literalComponent ####
+![Literal Component](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/literalComponent.png)
+
+#### builtinOrReferentialIdent ####
+![Built-in Or Referential Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferentialIdent.png)
+
+#### variadicProtoLiteral ####
+![Variadic Proto Literal](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicProtoLiteral.png)
 
 #### reqValueCount ####
 ![Required Value Count](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/reqValueCount.png)
 
-#### wholeNumber ####
-![Whole Number](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/wholeNumber.png)
-
-#### builtinOrReferential ####
-![Built-in Or Referential](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/builtinOrReferential.png)
+#### variadicLiteralDescriptor ####
+![Variadic Literal Descriptor](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/variadicLiteralDescriptor.png)
 
 #### constraint ####
 ![Constraint](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/constraint.png)
@@ -522,7 +569,7 @@
 #### bindingDifferentiator3 ####
 ![Binding Differentiator 3](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/bindingDifferentiator3.png)
 
-### Terminals ###
+## Terminals ##
 
 #### StdIdent ####
 ![Standard Identifier](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/StdIdent.png)
@@ -598,9 +645,19 @@
 #### ChevronText ####
 ![Chevron Text](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/ChevronText.png)
 
-### Pragmas ###
+## Ignore Symbols ##
 
-#### pragma ####
-![Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragma.png)
-<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+#### Whitespace ####
+![Whitespace](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/Whitespace.png)
 
+#### LineComment ####
+![Line Comment](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/LineComment.png)
+
+#### BlockComment ####
+![Block Comment](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/BlockComment.png)
+
+#### CommentCharacter ####
+![Comment Character](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/CommentCharacter.png)
+
+#### EndOfLine ####
+![End Of Line Marker](https://github.com/m2sf/m2-r10-syntax-diagrams/blob/master/png/EndOfLine.png)
